@@ -1,6 +1,6 @@
 {
 	"Name": "Fog Royalty",
-	"Version": 1795474667,
+	"Version": 1796098500,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -15,6 +15,7 @@
 				"52",
 				"7",
 				"258",
+				"324",
 				"11",
 				"16",
 				"17",
@@ -69,6 +70,7 @@
 				"99",
 				"100",
 				"103",
+				"325",
 				"275",
 				"105",
 				"106",
@@ -85,6 +87,7 @@
 				"119",
 				"120",
 				"122",
+				"326",
 				"126",
 				"304",
 				"128",
@@ -109,6 +112,7 @@
 				"157",
 				"163",
 				"244",
+				"321",
 				"168",
 				"169",
 				"171",
@@ -125,7 +129,9 @@
 				"185",
 				"186",
 				"265",
+				"322",
 				"256",
+				"323",
 				"317",
 				"195",
 				"204",
@@ -4058,6 +4064,57 @@
 		},
 		{
 			"Name": "The Judgment",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
 			"KillerNotes": "",
 			"IsDisabled": true,
 			"Map": [
